@@ -1,21 +1,21 @@
 Components:
 1.Navbar
-  a. Home
+  1. Home
     -extras after finish basic functionality
-  b. All products/filtered products
+  2. All products/filtered products
     -individual product w/in possible
-  c. Individual product
+  3. Individual product
     -Accessible from all products and individual categories.
-  d. Current user/nothing if no user logged in
+  4. Current user/nothing if no user logged in
     -This is user profile page
-  e. Sign up/nothing if user signed in
+  5. Sign up/nothing if user signed in
     -This is sign up form
-  f. Log in/nothing if user signed in
+  6. Log in/nothing if user signed in
     -This is sign in form/or dropdown/or automatic form(exists on its own)
-  g. Cart
-  h. Complete order
+  7. Cart
+  8. Complete order
     -Located only within cart component
-  i. Admin component/nothing if not admin
+  9. Admin component/nothing if not admin
     These components are all w/in admin
     1. Link to add new product(or dropdown)
     2. Link to add new category(or dropdown)
@@ -52,40 +52,40 @@ Redux and database in relation to the components:
 Particularities for Components(things that need to happen)
 1. Home - figure that out in the future
 2. All Products
-  a. Filter Options based on categories
-  b. Search for individual products
-  c. Add product/quantity to cart
-  d. Each product view has a link to the product
-  e. If product has no stock, it is not seen
+  - Filter Options based on categories
+  - Search for individual products
+  - Add product/quantity to cart
+  - Each product view has a link to the product
+  - If product has no stock, it is not seen
 3. Single Product
-  a. Adding to cart/quantity
-  b. Visual as in names, image, etc.
+  - Adding to cart/quantity
+  - Visual as in names, image, etc.
 4. User Profile Page
-  a. Info/visual
-  b. All previous orders displayed
-  c. Current order(if there is one) and option to cancel the order
-  d. Review buttons next to order items to review them
+  - Info/visual
+  - All previous orders displayed
+  - Current order(if there is one) and option to cancel the order
+  - Review buttons next to order items to review them
     i. Should be a star rating and a text rating
 5. Sign Up
-  a. Form with all  needed data
+  - Form with all  needed data
 6. Log In
-  a. Google Sign In
-  b. Facebook Sign In
+  - Google Sign In
+  - Facebook Sign In
 7. Log Out
-  a. Only seen when user logged in or just signed up
-  b. Session state???
+  - Only seen when user logged in or just signed up
+  - Session state???
 8. Cart
-  a. Is everything seen that was added to cart?
-  b. Remove item/change quantity options/buttons
-  c. Does page persist when reloaded? Workshop says:
+  - Is everything seen that was added to cart?
+  - Remove item/change quantity options/buttons
+  - Does page persist when reloaded? Workshop says:
       you may use sessionStorage, localStorage, cookies or JWT for this
-  d. Button to place order
+  - Button to place order
 9. Complete Order
-  a. Form with necessary data to fill in
-  b. Confirmation button
-  c. Automatic email after confirmed
-  d. Redirect to something?
+  - Form with necessary data to fill in
+  - Confirmation button
+  - Automatic email after confirmed
+  - Redirect to something?
 10. Admin
-  a. Add product or category
-  b. All products listed somewhere as a link? Leading to form to edit product.
-  c. All orders listed, should be able to edit status (Created, Processing, Cancelled, or Completed)
+  - Add product or category
+  - All products listed somewhere as a link? Leading to form to edit product.
+  - All orders listed, should be able to edit status (Created, Processing, Cancelled, or Completed)
