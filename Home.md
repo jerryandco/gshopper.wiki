@@ -1,28 +1,29 @@
-Components:
+Components:  
+
 1.Navbar
-  1. Home
+  - Home
     -extras after finish basic functionality
-  2. All products/filtered products
+  - All products/filtered products
     -individual product w/in possible
-  3. Individual product
+  - Individual product
     -Accessible from all products and individual categories.
-  4. Current user/nothing if no user logged in
+  - Current user/nothing if no user logged in
     -This is user profile page
-  5. Sign up/nothing if user signed in
+  - Sign up/nothing if user signed in
     -This is sign up form
-  6. Log in/nothing if user signed in
+  - Log in/nothing if user signed in
     -This is sign in form/or dropdown/or automatic form(exists on its own)
-  7. Cart
-  8. Complete order
+  - Cart
+  - Complete order
     -Located only within cart component
-  9. Admin component/nothing if not admin
+  - Admin component/nothing if not admin
     These components are all w/in admin
-    1. Link to add new product(or dropdown)
-    2. Link to add new category(or dropdown)
-    3. Link to individual product edit
-    4. Link to indvidual users edit
-    5. Link to individual category edit
-    6. Link to individual order edit
+    - Link to add new product(or dropdown)
+    - Link to add new category(or dropdown)
+    - Link to individual product edit
+    - Link to individual users edit
+    - Link to individual category edit
+    - Link to individual order edit
 Redux and database in relation to the components:
 1. Home
   -Initial fetch of all data
