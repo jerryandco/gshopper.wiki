@@ -23,8 +23,10 @@ Components:
     - Link to individual product edit
     - Link to individual users edit
     - Link to individual category edit
-    - Link to individual order edit
-Redux and database in relation to the components:
+    - Link to individual order edit  
+
+Redux and database in relation to the components:  
+
 1. Home
   -Initial fetch of all data
 2. All Products
@@ -49,8 +51,10 @@ Redux and database in relation to the components:
   c:Edit a Product = thunk put the product
   d:Edit a User = put
   f:Edit a Category = put
-  g:Edit an Order = put
-Particularities for Components(things that need to happen)
+  g:Edit an Order = put  
+
+Particularities for Components(things that need to happen)  
+
 1. Home - figure that out in the future
 2. All Products
   - Filter Options based on categories
